@@ -1,0 +1,499 @@
+{
+ "labels": {
+  "d:absorb": [
+   "5.1",
+   "15",
+   "section*.45"
+  ],
+  "d:atom": [
+   "1",
+   "1",
+   "section*.1"
+  ],
+  "d:bindingtrial": [
+   "3.2",
+   "8",
+   "section*.27"
+  ],
+  "d:cluster": [
+   "2",
+   "5",
+   "section*.20"
+  ],
+  "d:cut": [
+   "1.2",
+   "2",
+   "section*.4"
+  ],
+  "d:detect": [
+   "3.1",
+   "7",
+   "section*.25"
+  ],
+  "d:disc": [
+   "5.2",
+   "15",
+   "section*.46"
+  ],
+  "d:domain": [
+   "2",
+   "4",
+   "section*.13"
+  ],
+  "d:dress": [
+   "2.2",
+   "5",
+   "section*.21"
+  ],
+  "d:energy": [
+   "2",
+   "4",
+   "section*.14"
+  ],
+  "d:envelope": [
+   "4.1",
+   "11",
+   "section*.33"
+  ],
+  "d:epsi": [
+   "3.2",
+   "8",
+   "section*.28"
+  ],
+  "d:exampletwo": [
+   "6.2",
+   "18",
+   "section*.51"
+  ],
+  "d:exchange": [
+   "1",
+   "2",
+   "section*.7"
+  ],
+  "d:exps": [
+   "6.1",
+   "17",
+   "section*.49"
+  ],
+  "d:free": [
+   "2",
+   "4",
+   "section*.12"
+  ],
+  "d:gas": [
+   "1",
+   "2",
+   "section*.8"
+  ],
+  "d:gram": [
+   "4",
+   "11",
+   "section*.34"
+  ],
+  "d:group": [
+   "1",
+   "1",
+   "section*.2"
+  ],
+  "d:hardy": [
+   "3.2",
+   "8",
+   "section*.26"
+  ],
+  "d:independent": [
+   "1",
+   "3",
+   "section*.9"
+  ],
+  "d:invariance": [
+   "5.1",
+   "14",
+   "section*.43"
+  ],
+  "d:lattice": [
+   "1",
+   "2",
+   "section*.5"
+  ],
+  "d:loss": [
+   "2",
+   "4",
+   "section*.18"
+  ],
+  "d:margin": [
+   "1.1",
+   "2",
+   "section*.3"
+  ],
+  "d:momentum": [
+   "5",
+   "13",
+   "section*.39"
+  ],
+  "d:norm": [
+   "2",
+   "4",
+   "section*.15"
+  ],
+  "d:principal": [
+   "3.3",
+   "9",
+   "section*.29"
+  ],
+  "d:radial": [
+   "3.4",
+   "10",
+   "section*.31"
+  ],
+  "d:rat": [
+   "6.3",
+   "19",
+   "section*.52"
+  ],
+  "d:repair": [
+   "2",
+   "5",
+   "section*.19"
+  ],
+  "d:res": [
+   "2",
+   "5",
+   "section*.22"
+  ],
+  "d:response": [
+   "4",
+   "11",
+   "section*.32"
+  ],
+  "d:round": [
+   "2",
+   "4",
+   "section*.16"
+  ],
+  "d:run": [
+   "5.2",
+   "16",
+   "section*.47"
+  ],
+  "d:scaled": [
+   "5",
+   "13",
+   "section*.38"
+  ],
+  "d:seq": [
+   "2",
+   "4",
+   "section*.17"
+  ],
+  "d:series": [
+   "6.5",
+   "21",
+   "section*.54"
+  ],
+  "d:slope": [
+   "5.1",
+   "15",
+   "section*.44"
+  ],
+  "d:species": [
+   "1",
+   "2",
+   "section*.6"
+  ],
+  "d:survive": [
+   "4.2",
+   "12",
+   "section*.36"
+  ],
+  "d:symset": [
+   "4.2",
+   "13",
+   "section*.37"
+  ],
+  "d:threewave": [
+   "5.3",
+   "16",
+   "section*.48"
+  ],
+  "d:threshold": [
+   "5.1",
+   "13",
+   "section*.40"
+  ],
+  "d:ties": [
+   "5.1",
+   "13",
+   "section*.41"
+  ],
+  "d:tilt": [
+   "4",
+   "12",
+   "section*.35"
+  ],
+  "d:tilted": [
+   "6.4",
+   "20",
+   "section*.53"
+  ],
+  "d:trial": [
+   "5.1",
+   "14",
+   "section*.42"
+  ],
+  "d:types": [
+   "2",
+   "6",
+   "section*.23"
+  ],
+  "s:atom": [
+   "3",
+   "7",
+   "section.3"
+  ],
+  "s:gas": [
+   "5",
+   "13",
+   "section.5"
+  ],
+  "s:opening": [
+   "1",
+   "1",
+   "section.1"
+  ],
+  "s:plots": [
+   "6",
+   "17",
+   "section.6"
+  ],
+  "s:reduction": [
+   "2",
+   "3",
+   "section.2"
+  ],
+  "s:response": [
+   "4",
+   "11",
+   "section.4"
+  ]
+ },
+ "pdf": "027c4e891d4a7071d9f1d3ff8aee565ffff2374fd301fab942b5ba110359d270",
+ "review": {
+  "items": {
+   "70:A^2": {
+    "reason": "square of the matrix A that this row already lists",
+    "row": 32
+   },
+   "70:I_1": {
+    "reason": "one particle infimum, the listed function at index one",
+    "row": 10
+   },
+   "70:I_2": {
+    "reason": "two particle infimum, the listed function at index two",
+    "row": 10
+   },
+   "70:I_{N-1}": {
+    "reason": "infimum with one particle fewer, the listed function with shifted index",
+    "row": 10
+   },
+   "70:L^1": {
+    "reason": "integrable functions are the first Lebesgue space of this row",
+    "row": 4
+   },
+   "70:L^2": {
+    "reason": "square integrable functions are the second Lebesgue space of this row",
+    "row": 4
+   },
+   "70:L^{-1/2}": {
+    "reason": "inverse square root of the positive operator L listed here",
+    "row": 28
+   },
+   "70:L^{1/2}": {
+    "reason": "square root of the positive operator L listed in this row",
+    "row": 28
+   },
+   "70:N^{-2/3}": {
+    "reason": "negative fractional power of the particle number, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:R_{11}": {
+    "reason": "first diagonal entry of the listed shell matrix R",
+    "row": 26
+   },
+   "70:W_{P_R}": {
+    "reason": "the listed interaction matrix evaluated at the free projection",
+    "row": 48
+   },
+   "70:W_{ai}": {
+    "reason": "entry of the listed interaction matrix between upper and core states",
+    "row": 48
+   },
+   "70:W_{si}": {
+    "reason": "entry of the listed interaction matrix between shell and core states",
+    "row": 48
+   },
+   "70:Z^2": {
+    "reason": "square of the nuclear charge, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:\\R^3": {
+    "reason": "three dimensional real space is a power of the listed real line",
+    "row": 3
+   },
+   "70:\\Z^3": {
+    "reason": "integer lattice is a power of the listed integers",
+    "row": 3
+   },
+   "70:\\alpha_2": {
+    "reason": "the listed coupling constant for two identical species",
+    "row": 57
+   },
+   "70:\\dd": {
+    "reason": "the upright differential in an integral, standard and not defined",
+    "row": 0
+   },
+   "70:\\diag": {
+    "reason": "standard name for a diagonal matrix, universally understood operator",
+    "row": 0
+   },
+   "70:\\operatorname{Re}": {
+    "reason": "standard real part of a complex number, universally understood operator",
+    "row": 0
+   },
+   "70:\\phi_j": {
+    "reason": "the j th orbital of the frame listed in this row",
+    "row": 6
+   },
+   "70:\\pi": {
+    "reason": "the usual circle constant, which needs no notation row here",
+    "row": 0
+   },
+   "70:\\pi^2": {
+    "reason": "square of the circle constant, standard and needing no row",
+    "row": 0
+   },
+   "70:\\pi^3": {
+    "reason": "cube of the circle constant, standard and needing no row",
+    "row": 0
+   },
+   "70:a^3": {
+    "reason": "cube of a positive parameter in an orbital normalisation constant",
+    "row": 0
+   },
+   "70:a^{4/3}": {
+    "reason": "fractional power of a number in an elementary inequality only",
+    "row": 0
+   },
+   "70:b^3": {
+    "reason": "cube of a positive parameter in an orbital normalisation constant",
+    "row": 0
+   },
+   "70:c_i^{-1}": {
+    "reason": "reciprocal of the listed core gap for index i",
+    "row": 47
+   },
+   "70:e_{-j}": {
+    "reason": "the plane wave with opposite frequency from the listed basis",
+    "row": 56
+   },
+   "70:g_\\ab": {
+    "reason": "the listed gain function at the threshold value of the coupling",
+    "row": 59
+   },
+   "70:h^2": {
+    "reason": "square of the density deviation inside an integral, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:h^3": {
+    "reason": "cube of the density deviation inside an integral, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:m^{3/2}": {
+    "reason": "fractional power of the squared shell radius, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:n_{P_R}": {
+    "reason": "the listed density taken for the free spectral projection matrix",
+    "row": 9
+   },
+   "70:r^2": {
+    "reason": "square of a radius, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:r^3": {
+    "reason": "cube of a radius, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:s^2": {
+    "reason": "square of the species number, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:t^2": {
+    "reason": "square of the coupling parameter, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:t^3": {
+    "reason": "cube of the coupling parameter, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:t^{-1}": {
+    "reason": "reciprocal of the coupling parameter, an ordinary power of an already listed letter, not a new symbol",
+    "row": 0
+   },
+   "70:target-row-10@d:atom": {
+    "reason": "I sub zero is the base value listed with the atomic infimum",
+    "row": 10
+   },
+   "70:target-row-18@d:independent": {
+    "reason": "the two species matrices and their deviations are introduced at this destination",
+    "row": 18
+   },
+   "70:target-row-31@d:round": {
+    "reason": "the little o is the standard Landau symbol named in this row",
+    "row": 31
+   },
+   "70:target-row-37@d:dress": {
+    "reason": "f and v are the rescaled functional and limit listed with the dressed matrix",
+    "row": 37
+   },
+   "70:target-row-41@d:detect": {
+    "reason": "A is the compact set operator letter introduced in this detection step",
+    "row": 41
+   },
+   "70:target-row-45@d:principal": {
+    "reason": "Z and t are the charge and its reciprocal stated at this point",
+    "row": 45
+   },
+   "70:target-row-54@d:survive": {
+    "reason": "R sub t is the small coupling minimiser named in this row",
+    "row": 54
+   },
+   "70:target-row-60@d:threshold": {
+    "reason": "the threshold constants are defined in the display just after this destination",
+    "row": 60
+   },
+   "70:target-row-77@d:series": {
+    "reason": "j is the summation index of the generating series in this row",
+    "row": 77
+   },
+   "70:target-row-8@d:atom": {
+    "reason": "phi is the orbital vector inside the rank one matrix of this row",
+    "row": 8
+   },
+   "70:u_a^{-1}": {
+    "reason": "reciprocal of the listed upper gap for index a",
+    "row": 47
+   },
+   "70:w^2": {
+    "reason": "square of the real weight in a normalised trigonometric orbital",
+    "row": 0
+   },
+   "70:x^2": {
+    "reason": "square of a real variable in an elementary inequality only",
+    "row": 0
+   }
+  },
+  "source": "2bb75550c3edf56475188aacddcb5729a0b317bdc91aad98bbea0d031cd51939"
+ },
+ "source": "2bb75550c3edf56475188aacddcb5729a0b317bdc91aad98bbea0d031cd51939",
+ "version": "1.0"
+}

@@ -1,0 +1,75 @@
+\clearpage
+\section{Computed examples}\label{s:plots}
+\makeatletter
+\newcommand{\plate}[2]{\par\vfill\noindent\begin{minipage}{\linewidth}
+\def\@captype{figure}\centering
+\includegraphics[width=\ifnum#1<3 .85\else .90\fi\linewidth]{figures/f#1.pdf}
+\caption{#2}\label{fig:#1}\end{minipage}\par}
+\makeatother
+\subsection{A restricted atomic comparison}
+\phantomsection\label{d:exps}
+Take two opposite spins in normalized orbitals \((a^3/\pi)^{1/2}e^{-a|x|}\) and \((b^3/\pi)^{1/2}e^{-b|x|}\), with \(a,b>0\). Write \(u=(a+b)/2\), \(z=((a-b)/(a+b))^2\). Spherical averaging gives the direct integral
+\[
+ 16a^3b^3\int_0^\infty\!\!\int_0^\infty
+ \frac{r^2s^2 e^{-2ar-2bs}}{\max(r,s)}\dd r\dd s
+ =\frac{ab(a^2+3ab+b^2)}{(a+b)^3}.
+\]
+Split at \(r=s\) and integrate the larger radius first. Exchange between the two spins vanishes. The energy is \(u^2(1+z)-2Zu+u(1-z)(5-z)/8\). For \(Z>1\), minimization in \(u\) gives
+\[
+ E(Z,z)=-\frac{[Z-(1-z)(5-z)/16]^2}{1+z}.
+\]
+The unequal local minimum, when interior, has \(z=(1+\sqrt{52-48Z})/3\) by differentiation. Only equal exponents give a matrix invariant under all spin rotations. The charge density stays radial in both cases.
+\plate{01}{Computed energy gap, unequal minus equal, multiplied by \(10^3\). The crossing near \(1.07726\) applies only to this trial family. The unrestricted transition charges in \cref{th:atom} remain undetermined.}
+\plate{02}{Computed sections of \(10^3[E(Z,z)-E(Z,0)]\). At the trial crossing the two minima have different spin stabilizers. The endpoint \(z=1\) denotes a limit.}
+\clearpage
+\subsection{A split shell and a vanishing response}
+\phantomsection\label{d:examples}
+First take two particles, \(H_0=\diag(-2,0,0,3)\), \(V(D)=\tr(WD)\) with real symmetric \(W\) having unit entries on pairs \(12,14,34\) and their transposes, zero elsewhere. The bare interaction vanishes. Occupying the third basis vector in the shell maximizes \cref{eq:gain}, giving \(1/2+1/5+1/3=31/30\). The middle term charges a core-to-upper transition once.
+
+\phantomsection\label{d:exampletwo}Next take one particle, \(H_0=\diag(0,0,1)\), \(x=2\operatorname{Re}D_{12}\), \(y=2\operatorname{Re}D_{13}\) and \(V=x^{2\ell}-x^{\ell-1}y\) for even \(\ell\ge2\). On the free set \(g=x^{2\ell-2}R_{11}\). At given \(x\), positivity gives \(R_{11}\le(1+\sqrt{1-x^2})/2\), attained by a real pure state. With \(x^2=bu\), \(0<b<1\),
+\[
+ \frac{-M(b)}{b^\ell}=\max_{0\le u\le1}u^{\ell-1}
+ \left(\frac{1+\sqrt{1-bu}}2-u\right)
+ \longrightarrow c_\ell=\frac{(\ell-1)^{\ell-1}}{\ell^\ell}.
+\]
+Larger \(u\) cannot improve zero. Uniform convergence and elementary maximization give the limit. By \cref{th:gain} the energy gain is asymptotic to \(c_\ell t^{\ell+1}\).
+\plate{03}{Computed gain relative to the free minimum \(-2\) from direct diagonalization. The dashed line is the response coefficient in \cref{th:gain}.}
+\plate{04}{Computed normalized shell envelopes from scalar maximization. The order of the energy gain increases with \(\ell\), although the response vanishes at every bare minimum.}
+\clearpage
+\subsection{The cosine trial}
+\phantomsection\label{d:rat}
+For \(m=1\), let \(h_A=A\cos(4\pi x_1)\) and
+\(r_N(A)=J(h_A)/B(h_A)\). Here \(J(h_A)=A^2/8\). The expansion used in \cref{th:onset} also shows that \(B(h_A)/A^2\) is strictly increasing on \(0<A\le1\). Thus \(r_N(1)\) is the smallest ratio in this family. The interval
+\[
+ r_N(1)<\alpha<\al
+\]
+gives a negative interaction at the full amplitude, while the quadratic change at zero is positive. We evaluate the periodic integral by averaging at 1024 equally spaced angles. The plotted ratios concern one trial family and give upper bounds on \(\ab\).
+\plate{05}{Computed percentage \(100(1-r_N(A)/\al)\). The ratio approaches the threshold from below. Occupying one antipodal pair suffices for this comparison at each filling shown.}
+\plate{06}{Computed interaction along the trial at \(N=2\). Put \(p=r_2(1)/\al\). The curves use \(\alpha/\al=2p-1,p,(1+p)/2\), in that order from highest to lowest at \(A=1\).}
+\clearpage
+\subsection{Changing the core and counting the shell}
+\phantomsection\label{d:tilted}
+Use the orthonormal pair
+\[
+ \sqrt2\cos(2\pi x_1),\qquad
+ (1+w\sqrt2\cos(4\pi x_1))/\sqrt{1+w^2}.
+\]
+Only the second orbital changes with \(w\). The cost is \(\delta=4w^2/(1+w^2)\), and
+\[
+ h=A_1\cos(4\pi x_1)+A_2\cos(8\pi x_1),\quad
+ A_1=1+\frac{2\sqrt2w}{1+w^2},\qquad A_2=\frac{w^2}{1+w^2}.
+\]
+Consequently \(J=A_1^2/8+A_2^2/32\). We minimize the trial quotient in \cref{eq:critical} numerically on \(0\le w\le1/2\). The count comparison below it uses no such minimization. The vertical interval at each shell runs from the strict count to the inclusive count relative to the volume.
+\plate{07}{Computed trial bounds for \(N=2,m=1\). Mixing the constant with a higher mode lowers the trial quotient. Neither curve gives the global slope in \cref{eq:slope}.}
+\plate{08}{Computed offsets for the first shells. The inequalities \(U_4=33<V_4\) and \(L_{22}=437>V_{22}\) imply opposite conclusions for two species by \cref{th:runs}.}
+\clearpage
+\subsection{Two runs and the range of the count tests}
+\phantomsection\label{d:series}
+The coefficient of \(X^m\) in
+\[
+ \left(1+2\sum_{j=1}^{33} X^{j^2}\right)^3
+\]
+is \(U_m-L_m\) through \(m=1100\), since \(34^2>1100\). We sum these integer coefficients and skip zero coefficients. For the nonuniform test we compare \(U_m\) with \(4(333/106)m^{3/2}/3\) and for the uniform test \(L_m\) with \(4(355/113)m^{3/2}/3\), squaring positive sides before integer comparison. The bounds \(333/106<\pi<355/113\) give sufficient tests. They classify 189 and 152 of the 919 represented positive indices, respectively. The other 578 indices receive no verdict from these calculations.
+\plate{09}{Computed intervals \([(L_m-V_m)/\sqrt m,(U_m-V_m)/\sqrt m]\) for two runs of six shells. For two species, all partial fillings in the left run break symmetry and the right run has uniform minima at weak coupling. The index 991 has no shell.}
+\plate{10}{Cumulative counts from the two sufficient tests for \(s=2\). These finite counts give no limiting frequencies. The proof of unbounded run lengths uses the two signs of the sphere discrepancy.}
+\clearpage

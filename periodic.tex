@@ -1,0 +1,120 @@
+\section{Transition on the cubic torus}\label{s:gas}
+
+\phantomsection\label{d:scaled}
+The kinetic energy in \cref{eq:gas} is diagonal on \(e_j(x)=e^{2\pi i j\cdot x}\).
+Take \(H_0=-\Delta/(2\pi)^2-m\). Divide the energy by \(2\pi^2s\) and subtract the free minimum. We obtain \(E_t\) with
+\[
+ V=V_\alpha=J(h)-\alpha B(h),\qquad
+ t=\frac{\eta s}{4\pi^3},\qquad
+ \alpha=\alpha_s=\frac{2\pi C_x}{s}.
+\]
+\phantomsection\label{d:momentum}
+The factor \(1/(2\pi)\) comes from the Fourier multiplier \(4\pi/|2\pi p|^2\) and the pair factor \(1/2\). For the exchange normalization take one species of density \(\rho\) and continuum momentum radius \(p_F=(6\pi^2\rho)^{1/3}\). Its exchange magnitude per unit volume is
+\begin{align*}
+ \frac{1}{2(2\pi)^6}\int_{|a|,|b|\le p_F}\frac{4\pi\dd a\dd b}{|a-b|^2}
+ &=\frac{8\pi^2}{(2\pi)^6}\int_0^{2p_F}
+ \frac{\pi(4p_F+r)(2p_F-r)^2}{12}\dd r\\
+ &=\frac{p_F^4}{8\pi^3}=C_x\rho^{4/3}.
+\end{align*}
+The overlap volume is twice a spherical cap of height \(p_F-r/2\), found by integrating disk areas. This specifies the local approximation in \cref{eq:gas}.
+
+\subsection{Varying the exchange coefficient}
+\phantomsection\label{d:threshold}
+Allow arbitrary \(\alpha\ge0\). Write \(h_R=n_{P_R}-N\), and \(g_\alpha\) for \cref{eq:gain} with interaction \(V_\alpha\). Define
+\begin{align}
+ \ab&=\inf_{R\in X,\ h_R\ne0}\frac{J(h_R)}{B(h_R)},&
+ \al&=\frac{1}{4m(2/9)N^{-2/3}},\label{eq:ratio}\\
+ \alpha_c(t)&=\inf_{D,\ h\ne0}\frac{\delta(D)/t+J(h)}{B(h)}.&&\label{eq:critical}
+\end{align}
+Both infima use the chosen occupation convention. Strict convexity gives \(B>0\) off uniformity.
+\begin{theorem}[Discontinuous onset]\label{th:onset}
+\phantomsection\label{d:ties}
+The first infimum is attained away from zero density deviation and \(0<\ab<\al\). Let
+\(\mathcal T=\{R\in X:h_R\ne0,\ J(h_R)=\ab B(h_R)\}\). Then
+\begin{equation}\label{eq:slope}
+ \alpha_c(t)=\ab-t\max_{R\in\mathcal T}\frac{g_{\ab}(R)}{B(h_R)}+o(t)
+\end{equation}
+with a strictly positive maximum. At sufficiently small fixed \(t>0\), only uniform free states minimize below \(\alpha_c(t)\), both uniform and nonuniform states minimize at it, and every minimum above it is nonuniform. Near \(\ab\), all nonuniform minima have \(L^2\) distance from uniform bounded below independently of small \(t\).
+
+Thus for fixed \(\alpha\) and sufficiently small positive \(t\), all ground densities are uniform if \(\alpha<\ab\) and all are nonuniform if \(\alpha\ge\ab\). At \(\alpha=\ab\), limiting shell occupations maximize \(g_{\ab}\) among all bare ties.
+\end{theorem}
+\begin{proof}
+The density map is bounded from weighted trace norm to \(L^3\) by \(H^1\subset L^6\) on both factors of a singular-value expansion. Interpolating with \(L^1\) gives
+\[
+ \int n_D^{4/3}\le N^{5/6}\norm{n_D}_3^{1/2}\le K(1+\delta)^{1/2}.
+\]
+Hence at any fixed parameters minimizing sequences have bounded kinetic energy. Compactness of \(L^{-1/2}\) on both sides of the weighted matrix gives trace norm convergence along a subsequence by finite-rank approximation, preserving the constraints. Densities converge in \(L^1\), thus in \(L^2\) by interpolation. This gives continuity of both interaction terms and lower semicontinuity of the free cost yields existence.
+
+Every free density lies between \(L_m\ge1\) and \(U_m\) since \(C\le P_R\le C+F\). For \(a\ge1\), \(x\ge0\),
+\[
+ 0\le x^{4/3}-a^{4/3}-\tfrac43a^{1/3}(x-a)\le K(x-a)^2 .
+\]
+Divide by \(a^{4/3}\) and use boundedness of the quotient in \(x/a\), with a removable value at one. This proves the Taylor bound required by \cref{th:gain}, uniformly for bounded \(\alpha\), even if other densities vanish. A constant added to the derivative does not affect the comparisons at fixed trace. The field on the free set is multiplication by
+\begin{equation}\label{eq:field}
+ W=2\sum_{p\ne0}\frac{\widehat h_R(p)}{|p|^2}e_p
+       -\frac{4\alpha}{3}(N+h_R)^{1/3}.
+\end{equation}
+Only shell differences occur in \(h_R\). Thus \(J(h_R)\ge\norm{h_R}_2^2/(4m)\) and \(g_\alpha(R)\le K\norm{h_R}_2^2\), the latter by subtracting the constant field at uniformity and using the outer gaps. Equivalence of norms on the finite Fourier space and the quadratic Taylor coefficient \((2/9)N^{-2/3}\) give \(\liminf_{h_R\to0}J/B\ge\al\).
+
+\phantomsection\label{d:trial}
+For any shell index \(j\) occupy one combination of \(e_j,e_{-j}\), leave its orthogonal partner empty and use \(k-1\) other modes. Mixing the pair gives \(h_R=A\cos(4\pi j\cdot x)\) for \(0<A\le1\). This saturates the lower bound on \(J\). In the binomial expansion of \(B\) odd terms integrate to zero and all even coefficients from degree two on are positive, including the fourth. The expansion converges uniformly since \(N\ge2\). Thus the ratio is strictly below \(\al\) and approaches it as \(A\downarrow0\). Compactness now gives attainment, separation of \(\mathcal T\) from uniformity and positivity of \(\ab\).
+
+\phantomsection\label{d:invariance}We claim \(g_{\ab}(R)>0\) at every \(R\in\mathcal T\). First consider the field within the shell. Such \(R\) minimizes \(J-\ab B\) on \(X\), since this difference is nonnegative and vanishes at \(R\). Rotate any two shell eigenvectors of \(R\) with different occupations. The variation stays in \(X\) for either convention. Its energy derivative is twice the occupation difference times the real part of the corresponding entry of \(W\), up to sign. Changing the phase of one vector by \(i\) tests the imaginary part. Both derivatives vanish, so \(FWF\) preserves \(\ran R\).
+
+If \(g_{\ab}(R)=0\), the first sum in \cref{eq:gain} excludes coupling from the core to the kernel of \(R\) in the shell. The other sums exclude coupling from the core and \(\ran R\) to the upper space. Together with stationarity this makes \(C+\ran R\) invariant under multiplication by \(W\). This finite-dimensional space contains the constant function. A polynomial relation among \(1,W,W^2,\ldots\) and continuity on a connected torus force \(W\) constant. By \cref{eq:field} the cube root of \(N+h_R\) would be a trigonometric polynomial with the same nonzero frequency support as \(h_R\). Choose a linear functional with a unique strictly positive maximum on that support. Cubing gives a nonzero coefficient at three times its maximizing frequency, which is impossible. At uniformity \(g_\alpha=0\). The assertion about limiting occupations now follows by \cref{cor:survive}.
+
+\phantomsection\label{d:slope}
+For fixed \(\alpha<\ab\), \(J-\alpha B\ge(1-\alpha/\ab)J\) on the shell, so \cref{cor:survive} gives only uniform free minima for small \(t\). For the sharper comparison put \(\alpha=\ab-\sigma t\) with fixed real \(\sigma\). Completing the square in \cref{eq:lower} bounds \(E_t/t\) from below by
+\[
+ J(h_R)-\ab B(h_R)+t\left(\sigma B(h_R)-\frac{g_\alpha(R)}{1-Kt}\right).
+\]
+Any state of nonpositive energy has \(\delta=O(t)\) uniformly here by the kinetic bound. If \(\sigma\) exceeds the maximum in \cref{eq:slope}, the bracket stays positive near \(\mathcal T\). Near uniformity the first difference dominates a positive multiple of \(\norm{h_R}_2^2\) by the strict gap to \(\al\), and the bracket is bounded in modulus by a constant times this square. On the remaining compact set the first difference is strictly positive. If \(\sigma\) is smaller than the maximum, \cref{eq:upper} at a maximizing tie gives negative energy. Bracketing proves \cref{eq:slope}.
+
+\phantomsection\label{d:absorb}
+Finally, for \(\alpha\) in a fixed sufficiently small neighborhood of \(\ab\) and \(h_R\) sufficiently small, absorption in \cref{eq:lower} gives
+\(E_t\ge\delta/2+c t\norm{h_R}_2^2\) for some \(c>0\). Outside this neighborhood of uniformity in the shell, \cref{eq:close} gives a uniform positive lower bound on \(\norm h_2\) for nonpositive energy. Thus negative-energy minimizers as \(\alpha\downarrow\alpha_c(t)\) have a nonuniform limit along a subsequence at fixed small \(t\), by the compactness above. This limit has energy zero by \cref{eq:critical}. Uniform free states have zero energy and exist by occupying individual plane waves. Strict alternatives on either side follow directly from the ratio definition. The positive coefficient in \cref{eq:slope} places \(\alpha_c(t)\) strictly below \(\ab\) for small positive \(t\), giving the fixed-coefficient statements.
+\end{proof}
+
+\subsection{The count comparison}
+\begin{proof}[Proof of \cref{th:runs}]
+The inequality \(\alpha_s\ge\al\) is equivalent to
+\[
+ N\le(8m\alpha_s/9)^{3/2}=(2/s)^{3/2}V_m.
+\]
+The cosine trial then has strictly negative relative energy for every positive coupling, whereas uniform states have nonnegative energy. For \(s=1\), disjoint unit cubes centered at the lattice points give
+\(U_m\le(4\pi/3)(\sqrt m+\sqrt3/2)^3<2^{3/2}V_m\)
+for \(m\ge5\). For \(m=1,2,3,4\) the cumulative counts \(7,19,27,33\) satisfy the same strict comparison to \(2^{3/2}V_m\).
+
+For \(s=2\), \(U_m\le V_m\) suffices for the cosine trial. Conversely the decreasing second derivative of the exchange power and \(n_{P_R}\ge L_m\) give
+\[
+ B(h_R)\le(2/9)L_m^{-2/3}\norm{h_R}_2^2 .
+\]
+If \(L_m>V_m\), the bare interaction thus dominates a positive multiple of \(\norm{h_R}_2^2\). Apply \cref{cor:survive}.
+
+It remains to pass from one count to a run. \phantomsection\label{d:disc}For radii off the lattice spheres let
+\[
+ \mathcal D(r)=\#\{j\in\Z^3:|j|<r\}-4\pi r^3/3.
+\]
+The classical two-sided sphere discrepancy estimate \cite[\S2, (2.9)]{sphere} implies that \(\mathcal D(r)/r\) is unbounded in both signs at arbitrarily large radii. In the squared-radius variable the estimate is of order at least \(\sqrt{x\log x}\) along sequences of each sign. A boundary radius can be moved arbitrarily little to the side consistent with the count, or in the direction improving the desired sign.
+
+\leavevmode\phantomsection\label{d:run}
+Fix a length \(b\). After a positive discrepancy take the next \(b\) represented indices \(m>r^2\). Before a negative discrepancy take the preceding \(b\) represented indices \(m<r^2\). The three-square theorem gives \(|m-r^2|\le8(b+1)\) since every positive integer congruent to one modulo eight is represented. Hence \(|V_m-4\pi r^3/3|\le K_b r\) for large \(r\). In the first case \(L_m\) includes the preceding ball. In the second \(U_m\) is contained in the following ball. Choosing the discrepancy larger in magnitude than \(K_b r\) proves both conclusions. There are finitely many fillings in each run, so one small coupling bound suffices there.
+\end{proof}
+
+\subsection{A shell outside the two counts}
+\begin{proposition}\label{pr:three}
+Let \(s=2\), \(m=2\) and \(N=12\), with either occupation convention. Then \(\ab<\alpha_2\), where \(\alpha_2=\pi C_x\) is the exchange coefficient of the model, and every ground density is nonuniform for every \(\eta>0\).
+\end{proposition}
+\begin{proof}
+\phantomsection\label{d:threewave}
+Here \(L_m=7\), \(U_m=19\) and \(V_m=8\pi\sqrt2/3<12\), so the single cosine does not lower the free energy at second order. Fill the core, the three combinations \((e_j-e_{-j})/\sqrt2\) with
+\[
+ j=(1,1,0),\quad(0,-1,1),\quad(-1,0,-1),
+\]
+and two plane waves among the six shell modes not used by these pairs. Then \(h=-\sum_j\cos(4\pi j\cdot x)\). The three frequencies \(2j\) have squared length eight, are distinct up to sign and add to zero. Hence \(J(h)=\tfrac18\int h^2\), \(\int h^2=\tfrac32\) and \(\int h^3=-\tfrac32\). Put \(b_2=\tfrac29N^{-2/3}\). In Taylor's formula to third order the fourth-order remainder is positive wherever \(h\ne0\), since \(N+h\ge9\), and therefore
+\[
+ B(h)>b_2\Big(\int h^2-\frac{2}{9N}\int h^3\Big)=b_2\int h^2\Big(1+\frac1{54}\Big).
+\]
+Thus \(J(h)/B(h)<\tfrac{54}{55}\al\). Since \(\al/\alpha_2=(81/(8\pi^2))^{1/3}<55/54\), this is smaller than \(\alpha_2\). The trial is a free ground matrix with \(J(h)-\alpha_2B(h)<0\), while states with uniform density have nonnegative relative energy.
+\end{proof}
+

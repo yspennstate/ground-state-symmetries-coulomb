@@ -1,0 +1,82 @@
+\section{The energy gained by leaving a shell}\label{s:response}
+
+For the periodic application we need a comparison that is uniform up to the boundary of the occupation domain. In this section take \(H_0\) with compact resolvent. We need only the lower bound on \(V\) and a uniform quadratic Taylor remainder about each \(P_R\) for nearby admissible matrices, with continuous bounded fields \(W_{P_R}\) in the weighted dual norm.
+
+\phantomsection\label{d:response}
+Take free orthonormal eigenvectors \(e_i,e_s,e_a\) in the core, shell and upper space, with respective energies \(-c_i,0,u_a\). In this section \(s\) is a shell index. Diagonalize \(R\) there with eigenvalues \(r_s\). Write \(W=W_{P_R}\), \(W_{ij}=\ip{e_i}{We_j}\), using form pairings. Define
+\begin{equation}\label{eq:gain}
+ g(R)=\sum_{i,s}\frac{(1-r_s)|W_{si}|^2}{c_i}
+ +\sum_{s,a}\frac{r_s|W_{as}|^2}{u_a}
+ +\sum_{i,a}\frac{|W_{ai}|^2}{c_i+u_a}.
+\end{equation}
+The two shell sums are traces against \(1_F-R\) and \(R\). Thus the expression is independent of the basis and is affine in \(R\) when the field is frozen. The weighted dual bound and the outer gaps bound each sum uniformly since \(C+F\) has finite rank. The same bounds give continuity by polarization.
+
+\begin{theorem}[Relative energy comparison]\label{th:gain}
+For small \(\delta\), choose \(R\) by \cref{eq:close}. Then
+\begin{equation}\label{eq:lower}
+ E_t(D)\ge tv(R)+(1-Kt)\delta-2t\sqrt{\delta g(R)}.
+\end{equation}
+Conversely for each \(R\in X\) there is an admissible trial matrix with
+\begin{equation}\label{eq:upper}
+ E_t(D)\le tv(R)-t^2 g(R)+K t^3g(R).
+\end{equation}
+\phantomsection\label{d:envelope}In particular, with \(M(b)=\min_X(v-bg)\),
+\[
+ M(t+Kt^2)\le t^{-1}\inf E_t\le M(t-Kt^2).
+\]
+\end{theorem}
+\begin{proof}
+Taylor expansion by \cref{eq:close} costs \(O(\delta)\) in \(V\), including the diagonal blocks of the linear change. We split each core-to-upper matrix element between two positive forms, allocating the fraction \(c_i/(c_i+u_a)\) to holes and the rest to particles.
+\phantomsection\label{d:gram}
+Put \(B_0=1-D\) and
+\[
+ x_i=\sum_s W_{si}e_s+\sum_a\frac{c_i W_{ai}}{c_i+u_a}e_a,\qquad
+ y_a=\sum_s W_{sa}e_s+\sum_i\frac{u_a W_{ia}}{c_i+u_a}e_i .
+\]
+The off-diagonal change between the three blocks is twice the real part of
+\[
+ -\sum_i\ip{x_i}{B_0 e_i}+\sum_a\ip{y_a}{D e_a},
+\]
+using inner products linear in the second variable. Apply Cauchy--Schwarz to the direct sum of the two Gram forms, with weights \(c_i,u_a\) on the basis vectors. This bounds the modulus before doubling by \(\sqrt{\delta Q}\), where
+\[
+ Q=\sum_i c_i^{-1}\ip{x_i}{B_0 x_i}+
+ \sum_a u_a^{-1}\ip{y_a}{D y_a}.
+\]
+At \(D=P_R\) the result is \(Q=g(R)\), since the two squared fractions divided by their costs sum to \(1/(c_i+u_a)\). The total squared vector norms with the same weights are uniformly bounded. Replacing the diagonal blocks costs \(O(\delta)\). The only cross errors touch \(Ux_i\) or \(Cy_a\), and
+\[
+ \sum_i c_i^{-1}\norm{Ux_i}^2+\sum_a u_a^{-1}\norm{Cy_a}^2
+ =\sum_{i,a}\frac{|W_{ai}|^2}{c_i+u_a}\le g(R).
+\]
+By \cref{eq:close} the cross blocks have norm \(O(\sqrt\delta)\). Thus
+\(Q\le g+K\sqrt{\delta g}+K\delta\le(\sqrt g+K'\sqrt\delta)^2\).
+The estimates justify passage from spectral truncations by square summability and weighted trace duality. This proves \cref{eq:lower}.
+
+\phantomsection\label{d:tilt}
+For the upper bound take a rank-\(k\) shell projection \(J_0\), and write \(P=C+J_0\). Keep the field \(W\) fixed at the original \(R\). Let \(g_{J_0}\) be \cref{eq:gain} computed with \(J_0\) and this field. For free energies \(E_i,E_j\) define the map \(T\) from occupied to empty space by
+\[
+ T_{ji}=-W_{ji}/(E_j-E_i)\quad(E_j>E_i),\qquad T_{ji}=0\quad(E_j=E_i).
+\]
+Here \(i,j\) run over all occupied and empty indices respectively in a basis adapted to \(P\). The sum of \((E_j-E_i)|T_{ji}|^2\) is \(g_{J_0}\) and \(\norm{L^{1/2}T}_{\rm HS}^2\le K g_{J_0}\). Project onto the graph of \(tT\). Writing \(P\) also for inclusion of its range gives the weighted trace expansion
+\begin{align*}
+ &(P+tT)(1_P+t^2T^*T)^{-1}(P+tT)^*\\
+ &\qquad=P+t(T+T^*)+t^2(TT^*-T^*T)+O(t^3g_{J_0}).
+\end{align*}
+Indeed expand the inverse through the linear term in \(t^2T^*T\), bounding its remaining norm by \(t^4\norm T^4\). Use the two outside Hilbert--Schmidt bounds and bounded \(g_{J_0}\). The free cost is \(t^2g_{J_0}+O(t^3g_{J_0})\). The interaction change paired with \(W\) is \(-2tg_{J_0}+O(t^2g_{J_0})\).
+
+For fractional \(R\), decompose it into a convex sum of \(J_0\)'s by splitting two interior eigenvalues in opposite directions until one reaches a boundary in each child. One fractional eigenvalue alone is impossible since the trace is integral. Average the graph projections with these same weights. The coefficients \(g_{J_0}\) average to \(g(R)\) precisely because the field was held fixed. Convexity of the squared norm gives squared displacement from \(P_R\) at most \(Kt^2g(R)\). Apply the Taylor estimate once to this average. For pure \(R\) take the single trial. This proves \cref{eq:upper}. Completing the square in \(\sqrt\delta\) gives the envelope bounds, since only low free costs can minimize for small \(t\).
+\end{proof}
+
+\begin{corollary}[Survival of a free minimum]\label{cor:survive}
+\phantomsection\label{d:survive}
+Suppose a free state has interaction \(v_*\). The minimum equals \(tv_*\) for all sufficiently small \(t>0\) exactly when some \(K>0\) satisfies
+\[
+ g(R)\le K(v(R)-v_*)\quad\text{on }X .
+\]
+Then the only minimizers are the free states with \(v=v_*\). \leavevmode\phantomsection\label{d:symset}If this condition fails and \(V\ge v_*\) on a set \(\mathcal S\) of admissible states, for instance those with a prescribed symmetry, then no minimizer lies in \(\mathcal S\). In general every limit of minimizing occupations minimizes \(v\) and maximizes \(g\) among those tied for least \(v\).
+\end{corollary}
+\begin{proof}
+Under the bound, absorb the mixed term in \cref{eq:lower} to get
+\(E_t-tv_*\ge\delta/2+t(v-v_*)/2\) at low cost. Otherwise take a violating point with \(K=2/t\) in \cref{eq:upper} for each small \(t\). It gives strict improvement. For the last assertion, letting \(R_t\) be chosen by \cref{eq:close}, the two bounds give
+\(v(R_t)-tg(R_t)\le v(R)-tg(R)+O(t^2)\)
+for any \(R\). Take \(R\) maximizing \(g\) among bare minima, pass to the limit and then use \(v(R_t)\ge v(R)\) before dividing by \(t\).
+\end{proof}

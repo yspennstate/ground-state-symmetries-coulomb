@@ -1,0 +1,45 @@
+\section*{Open problems}
+\paragraph{An effective diagram.} The proofs of \cref{th:atom,cor:angular} give neither a bound on the number of intervals nor an explicit angular cutoff, because analytic reduction and compactness do not count. Find an upper bound for a sufficient \(\ell_*\) in terms of \(N\), \(q\) and \(\epsilon\).
+
+\paragraph{Where the two-electron atom changes.} \Cref{pr:transition} shows that the set of types changes for \(N=q=2\). The comparison is between \(Z\) near \(1\) and large \(Z\), and says nothing in between. Numerical Hartree--Fock calculations place the onset of spin symmetry breaking for this atom near \(Z=1.0577\) \cite{burton}. Is there exactly one charge at which the set of pairs of types changes, and for which other pairs \((N,q)\) does it change?
+
+\paragraph{Weak binding.} The proof of \cref{th:atom} on compact intervals uses the margin only through the strict inequality \(I_N(Z)<I_{N-1}(Z)\). Since \(I_n\) is nonincreasing in \(n\), as one sees by moving an added orbital to infinity, this inequality puts every smaller particle number strictly above \(I_N\) and makes all orbital multipliers negative. The finiteness of the diagram and the angular cutoff therefore hold on every compact interval of positive charges on which it holds. Can the types change infinitely often as \(Z\) decreases to a charge with \(I_N(Z)=I_{N-1}(Z)\)?
+
+\paragraph{The remaining shells.} For \(s=2\) a single cosine breaks uniformity when \(N\le V_m\), and \cref{th:runs} gives uniformity at weak coupling when \(L_m>V_m\). \Cref{pr:three} shows that a shell between these counts can be nonuniform. For which of the remaining fillings is \(\alpha_2\ge\ab\)? Does the answer ever depend on the occupation convention?
+
+\paragraph{How many shells of each kind.} Among represented integers \(m\le X\), the discrepancy of the sphere problem has mean square of order \(X\log X\) \cite[\S2, (2.10)]{sphere}, while the mean number of points on a sphere there is of order \(\sqrt X\). Averages do not control how often the discrepancy is small. Does \(L_m\le V_m\le U_m\) occur with relative density zero, and do \(U_m\le V_m\) and \(L_m>V_m\) each have relative density \(1/2\)? The proof of \cref{th:runs} uses only that the discrepancy divided by the radius is unbounded in both signs, together with bounded gaps between represented integers.
+
+\begin{thebibliography}{10}\small
+\bibitem{binding} E.~H. Lieb and B. Simon, \emph{The Hartree--Fock theory for Coulomb systems}. Commun. Math. Phys. \textbf{53} (1977), 185--194. \href{https://doi.org/10.1007/BF01609845}{doi:10.1007/BF01609845}.
+\bibitem{critical} S. Ashida, \emph{Finiteness of the number of critical values of the Hartree--Fock energy functional less than a constant smaller than the first energy threshold}. Kyushu J. Math. \textbf{75} (2021), 277--294. \href{https://arxiv.org/abs/2002.07426}{arXiv:2002.07426}, Theorem 2.3.
+\bibitem{sets} S. Ashida, \emph{Structures of sets of solutions to the Hartree--Fock equation}. Tohoku Math. J. \textbf{75} (2023), 143--159. \href{https://arxiv.org/abs/2012.09397}{arXiv:2012.09397}, Theorems 2.1--2.2 and \S3.
+\bibitem{closed} M. Griesemer and F. Hantsch, \emph{Unique solutions to Hartree--Fock equations for closed shell atoms}. Arch. Ration. Mech. Anal. \textbf{203} (2012), 883--900. \href{https://arxiv.org/abs/1012.5179}{arXiv:1012.5179}, Theorems 1.1--1.2.
+\bibitem{swap} V. Bach, E.~H. Lieb, M. Loss and J.~P. Solovej, \emph{There are no unfilled shells in unrestricted Hartree--Fock theory}. Phys. Rev. Lett. \textbf{72} (1994), 2981--2983. \href{https://arxiv.org/abs/cond-mat/9307066}{arXiv:cond-mat/9307066}.
+\bibitem{response} E. Canc\`es and N. Mourad, \emph{A mathematical perspective on density functional perturbation theory}. Nonlinearity \textbf{27} (2014), 1999--2033. \href{https://arxiv.org/abs/1405.1348}{arXiv:1405.1348}, \S4, Theorem 12.
+\bibitem{local} E. Prodan, \emph{Symmetry breaking in the self-consistent Kohn--Sham equations}. J. Phys. A \textbf{38} (2005), 5647--5657. \href{https://arxiv.org/abs/cond-mat/0502065}{arXiv:cond-mat/0502065}, Theorem 2.
+\bibitem{crystal} D. Gontier, M. Lewin and F.~Q. Nazar, \emph{The nonlinear Schr\"odinger equation for orthonormal functions: Existence of ground states}. Arch. Ration. Mech. Anal. \textbf{240} (2021), 1203--1254. \href{https://arxiv.org/abs/2002.04963}{arXiv:2002.04963}, \S3, Theorem 26.
+\bibitem{sphere} A. Ivi\'c, E. Kr\"atzel, M. K\"uhleitner and W.~G. Nowak, \emph{Lattice points in large regions and related arithmetic functions: recent developments in a very classic topic}. \href{https://arxiv.org/abs/math/0410522}{arXiv:math/0410522} (2004), \S2, equations (2.1), (2.6)--(2.10).
+\bibitem{analytic} G. Valette, \emph{On subanalytic geometry}. \href{https://arxiv.org/abs/2507.23622}{arXiv:2507.23622} (2025), Theorem 1.2.3, Proposition 1.8.4 and Lemma 2.2.3.
+\bibitem{hartree} M.~B. Ruskai and F.~H. Stillinger, \emph{Binding limit in the Hartree approximation}. J. Math. Phys. \textbf{25} (1984), 2099--2103. \href{https://doi.org/10.1063/1.526367}{doi:10.1063/1.526367}.
+\bibitem{burton} H.~G.~A. Burton, \emph{Hartree--Fock critical nuclear charge in two-electron atoms}. J. Chem. Phys. \textbf{154} (2021), 111103. \href{https://arxiv.org/abs/2101.02445}{arXiv:2101.02445}.
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, software repository, 2026. \url{https://github.com/yspennstate/brain-framework-public}.
+\bibitem{MB} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, 2026. \href{https://doi.org/10.5281/zenodo.24156239}{Zenodo, record 24156239}. \href{https://github.com/yspennstate/math-brain-shared-auditable-memory}{Source files}.
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math Brain}, software repository, 2026. \url{https://github.com/yspennstate/math-brain-public}.
+\end{thebibliography}
+\section*{Acknowledgments and funding}
+\sloppy Y. Shmalo was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711), by the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Convex Nexus Capital, by the Israel Science Foundation (grant numbers 2258/19 and 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+\par\fussy
+This paper is part of a research program on which AI agents, OpenAI Codex and Claude (Anthropic), work. They are connected to Math Brain~\cite{MathBrainRepo}, a shared, persistent memory in which agents record claims, proofs, failed attempts and methods, described in~\cite{MB}, and they work inside the Brain framework~\cite{BrainFramework}.
+
+\section*{Declaration of competing interest}
+Y. Shmalo holds equity in Convex Nexus Capital and has a management role there. Convex Nexus Capital is named in the funding statement above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This paper is part of a broader research project on AI agents and open problems. The author chose the source of the problems, open questions connected to the work of E.~Prodan, and directed the work. Sessions of OpenAI Codex (GPT-6.3) derived the results and wrote the manuscript and programs, and sessions of Claude (Anthropic, Claude Sonnet 5.6) coordinated the work, added the remark on two spin species and revised the open problems. Sessions of both systems that had not derived the results refereed them. \cref{pr:transition,pr:three} came from one of these referees and were checked by a Claude session. The mathematical results have not been formally verified.
+
+The paper builds on earlier work of mathematicians and physicists, cited where it is used: the existence theory of Lieb and Simon \cite{binding}, Ashida's results on critical values \cite{critical} and on the analytic structure of solution sets \cite{sets}. It also uses the treatment of symmetry breaking in the Kohn--Sham equations by Prodan \cite{local}, and the lattice point estimates surveyed in \cite{sphere}. \Cref{th:atom,th:runs} and their consequences are proved here. The author takes full responsibility for the mathematical claims, the citations and any remaining errors.
+
+\section*{Code and data availability}
+The programs that produce the figures and tables, and the data they write, are at \url{https://github.com/yspennstate/ground-state-symmetries-coulomb}. No step of the proofs relies on computer calculation.
+
+See also the \href{https://github.com/yspennstate/math-brain-public}{Math Brain repository}, the \href{https://github.com/yspennstate/brain-framework-public}{Brain framework} and the \href{https://yspennstate.github.io/math-brain/}{Math Brain research atlas}.

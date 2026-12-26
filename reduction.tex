@@ -1,0 +1,103 @@
+\section{Reduction at an isolated shell}\label{s:reduction}
+The difficulty at weak coupling is that the projection onto the lowest \(N\) states need not be continuous. The projection onto the whole cluster is separated by fixed gaps. We use it to move an arbitrary occupation to the perturbed cluster. Only after this step do we minimize over occupations.
+
+\phantomsection\label{d:free}
+Let \(H_0\) be self-adjoint and bounded below on a separable complex Hilbert space \(\Hh\). Shift the selected eigenvalue to zero. Write \(C,F,U\) for the negative, zero and positive spectral projections and also for their ranges. Assume \(C,F\) finite dimensional and \(H_U=H_0|_U\ge a_0>0\) when \(U\ne0\). No compact resolvent is required. Set \(d=\dim F\) and take \(N=\dim C+k\) with integer \(1\le k<d\). We also allow \(k=0\) for closed shells.
+
+Let \(D\) range over the pure or ensemble domain of trace \(N\) as in \cref{s:opening}, with finite absolute free energy. \phantomsection\label{d:domain}Let \(X\) be the corresponding shell domain
+\[
+ 0\le R\le 1_F,\qquad \tr R=k,\qquad
+ R^2=R\ \text{in the pure problem}.
+\]
+The free ground matrices are \(P_R=C+R\) for \(R\in X\).
+\phantomsection\label{d:energy}
+For \(t>0\) minimize
+\[
+ E_t(D)=\delta(D)+tV(D),\qquad
+ \delta(D)=\tr H_0(D-C).
+\]
+These are form traces. The free cost \(\delta\) is the sum of the costs of holes in \(C\) and particles in \(U\), weighted by absolute free energies.
+\phantomsection\label{d:norm}
+Let \(L=1+|H_0|\). Use the real Banach space of self-adjoint matrices \(A\) with
+\(\en A=\norm{L^{1/2}A L^{1/2}}_1<\infty\), where the subscript 1 denotes trace norm. Assume \(V\) continuous on the domain in this norm, bounded below there by \(-a-b\delta\) for fixed \(a,b\ge0\), and extended with locally Lipschitz differential to a neighborhood of the free ground set. Denote its differential at \(D\) by the form \(W_D\), so \(L^{-1/2}W_D L^{-1/2}\) is bounded. The compact group \(G\) now acts continuously and unitarily, commutes with \(H_0\) and preserves the interaction including its extension. In estimates each of \(K,K'\) denotes a finite model-dependent constant, allowed to increase.
+
+\begin{lemma}\label{lem:close}
+For small \(\delta=\delta(D)\) one can choose \(R\in X\) with
+\begin{equation}\label{eq:close}
+ \norm{FDF-R}_1\le K\delta,\qquad \en{D-P_R}\le K\sqrt\delta .
+\end{equation}
+Both variational problems have minimizers for all sufficiently small \(t>0\).
+\end{lemma}
+\begin{proof}
+\phantomsection\label{d:round}
+The outer gaps bound the weighted traces of \(C(1-D)C\) and \(UDU\) by \(K\delta\). Blocks touching \(U\) cost at most \(K\sqrt\delta\) in weighted trace norm by factoring through \(D^{1/2}\) and multiplying two Hilbert--Schmidt norms. For the \(C,F\) block factor through \((1-D)^{1/2}\). The trace of \(S=FDF\) differs from \(k\) by at most \(K\delta\). Adjust eigenvalues inside the unit interval by this total amount. In the pure case \(\tr(S-S^2)=\tr FD(C+U)DF\le K\delta\), so rounding to the nearest endpoint costs at most twice this trace. The rounded trace is an integer within \(O(\delta)\) of \(k\), hence equals \(k\).
+
+\phantomsection\label{d:seq}
+Comparison with a free state gives \(\delta(D_j)\le Kt+o(1)\) on a minimizing sequence, where \(o(1)\) refers to \(j\to\infty\) at fixed \(t\). For fixed small \(t\) pass to a subsequence on which \(A_j=L^{1/2}D_jL^{1/2}\) converges weak star against compact operators to \(A\). Its trace is bounded since \(|H_0|-H_0\) is finite rank. Put \(D=L^{-1/2}AL^{-1/2}\). Weak operator convergence gives \(0\le D\le1\). Write
+\phantomsection\label{d:loss}
+\[
+ \tr D=N-\mu,\qquad \lim_j\delta(D_j)=\delta(D)+\xi .
+\]
+Here \(\mu\ge0\), and \(\xi\ge a_0\mu\) by lower semicontinuity of the upper trace weighted by \(H_U-a_0\), using convergence on the two finite spaces. Indeed one takes the supremum over finite-rank tests after sandwiching the weighted matrix by the bounded square root of \((H_U-a_0)/L\) on \(U\). If there is no upper space the problem is finite dimensional. The trace defect of \(A_j\) is \(\mu+\xi\).
+
+For any increasing finite-rank cutoffs converging strongly to the identity, the finite block converges in norm at fixed cutoff and each cross block converges against every bounded test since one side has finite rank. The limiting tail trace equals the tail trace of \(A\) plus \(\mu+\xi\). The cross trace norm is bounded by the geometric mean of the diagonal traces. Taking first the upper limit in \(j\), then exhausting the space, gives
+\[
+ \limsup_j\en{D_j-D}^2\le K\xi,\qquad
+ \limsup_j |W_D[D_j-D]|\le K\xi .
+\]
+For the second estimate each positive tail costs at most its trace times the weighted dual norm. The derivative exists here since \(\xi=O(t)\) and \cref{eq:close} places the sequence near a common free matrix after taking a subsequence. Compactness of the free set makes the Taylor bounds uniform on the short segments in use.
+
+\phantomsection\label{d:repair}
+Restore trace by mixing \(D\) with a free rank-\((N+1)\) projector occupying the core and \(k+1\) zero modes, with weight \(\mu/(1+\mu)\) on the projector. This costs \(O(\mu)\) in weighted norm and does not increase \(\delta\). For pure sequences use a different repair. Weak operator convergence of matrices of rank \(N\) gives rank at most \(N\) by finite minors. Since \(\mu<1\), the limit has rank \(N\) with eigenvalues at least \(1-\mu\) on its range. Replace these by one. The increase is bounded in operator order by \(\mu D/(1-\mu)\), so the weighted distance is \(O(\mu)\) and the increase in free cost is at most \(\mu\delta(D)/(1-\mu)\) by dropping the favorable core term. Denote the repaired matrix by \(D'\). Taylor expansion and the defect estimates give
+\[
+ \lim_j E_t(D_j)\ge E_t(D')+(1-Kt)\xi.
+\]
+Thus \(\xi=\mu=0\), and the strong limit is a minimizer.
+\end{proof}
+
+\phantomsection\label{d:cluster}
+Let \(C_t(D),F_t(D)\) project onto the core and the entire central cluster of \(H_0+tW_D\). Use the isometry
+\[
+ Y_t(D)=F_t(D)F(FF_t(D)F)^{-1/2}
+\]
+from \(F\), with the inverse taken on \(F\).
+\begin{theorem}[Shell classification]\label{th:reduce}
+\phantomsection\label{d:dress}
+For every \(R\in X\) and small \(t>0\), the equation
+\begin{equation}\label{eq:dress}
+ D_t(R)= C_t(D_t(R))+Y_t(D_t(R))R Y_t(D_t(R))^*
+\end{equation}
+has a unique solution near the free ground set. The map \(R\mapsto D_t(R)\) gives a \(G\)-equivariant bijection from global minimizers on \(X\) of
+\[
+ f(t,R)=t^{-1}E_t(D_t(R)),\qquad f(0,R)=v(R)=V(P_R)
+\]
+to all global ground matrices. Corresponding stabilizers agree.
+
+If the extension of \(V\) is real analytic, the critical values of \(f(t,\cdot)\) on the strata of \(X\) given by the multiplicities of zero and one form finitely many convergent Puiseux graphs near \(0^+\). The occupations selected are precisely the stratum-critical points on the lowest graph, ordered by the first unequal coefficient. The selectable limits are precisely the endpoints of convergent Puiseux arcs of such points.
+\end{theorem}
+\begin{proof}
+\phantomsection\label{d:res}
+On fixed contours around the two clusters, the weighted resolvent is
+\[
+ L^{1/2}(z-H_0-tW_D)^{-1}L^{1/2}
+ =\big[L^{-1/2}(z-H_0)L^{-1/2}-t L^{-1/2}W_D L^{-1/2}\big]^{-1}.
+\]
+The free inverse is uniformly bounded by the spectral theorem. The small relative form bound gives a closed lower bounded form. A Neumann series also applies on the remaining low real gaps and a lower half-line, excluding additional low spectrum. Contour integration gives changes \(O(t)\) and differences bounded by \(Kt\en{D-D'}\) in weighted operator norm. Ranks are constant by continuity. Bounded ranks convert these bounds to weighted trace norm. For the isometry use its finite-dimensional domain and the power series of the inverse square root. The estimates are uniform by compactness of the free set.
+
+The right side of \cref{eq:dress} contracts on a fixed small closed ball about \(P_R\) and has image within \(Kt\) of \(P_R\). Any solution near the free set belongs to this ball. Its image is admissible, and uniqueness gives equivariance. Under analyticity the same constructions are real analytic. To see this in weighted trace norm, express each projection as an isometry times its adjoint, using the same formula for the core. The analytic implicit function theorem applies since the residual derivative in the matrix variable is identity at zero coupling. This gives analytic extensions to neighborhoods of the compact shell domain in self-adjoint coordinates. The upper particle and core hole amplitudes are \(O(t)\) in form norm by the projection estimates. Their costs are \(O(t^2)\), also for nearby unconstrained \(R\) by linearity of the trace at fixed spectral factors. Thus division by \(t\) gives the asserted analytic extension.
+
+At an ensemble minimum, differentiation along segments gives minimization of the linearized trace. By spectral ordering this fills the core and leaves the upper space empty. For a pure minimum vary each occupied vector toward orthogonal form-domain vectors, with real and imaginary coefficients. All cross forms of the linearized operator vanish. Its form against each occupied vector is therefore a bounded functional in the ambient Hilbert norm, as one sees by projecting the test vector onto the occupied space. The occupied space lies in the operator domain and reduces the operator. Core holes and upper occupations now have integer traces, which tend to zero by \cref{lem:close} and the projection estimates. Thus every minimum satisfies \cref{eq:dress} with \(R=Y_t(D)^*DY_t(D)\). This is an equivariant inverse on the image. Since all trial images are admissible, restricted minimization gives exactly the full ground set.
+
+For the analytic statement we use the usual restricted analytic structure and its cell decomposition, curve selection and one-variable Puiseux theorems \cite{analytic}. Each stratum is a smooth semialgebraic manifold. Choose the orthogonal zero and one spaces as a flag and then the strictly interior matrix of prescribed trace on their complement. Finite boxes of analytic extension suffice for \(f\) and its derivatives. The equations for vanishing tangential differential and their images in the parameter-value plane are globally subanalytic. At fixed \(t\), Sard's theorem gives measure zero for the critical values, hence finiteness by definability on the line. Cell decomposition gives finitely many graphs sufficiently near \(0^+\), and boundedness gives convergent Puiseux expansions. Every minimum is critical on its stratum and every recorded value is attained. For a limiting occupation apply analytic curve selection to the set on the lowest graph, then invert the first nonzero power of the parameter along the arc. This proves the final assertion.
+\end{proof}
+
+\phantomsection\label{d:types}
+For a closed subgroup \(H\subset G\) write the shell as a sum of inequivalent irreducibles \(V_\nu\) with multiplicities \(m_\nu\). An \(H\)-invariant ground matrix exists exactly when the unrestricted shell minimum of \(f(t,\cdot)\) equals the minimum subject to
+\[
+ R=\bigoplus_\nu 1_{V_\nu}\otimes R_\nu,\qquad
+ 0\le R_\nu\le1,\qquad \sum_\nu \dim(V_\nu)\tr R_\nu=k,
+\]
+with projection constraints for pure states and empty minimum \(+\infty\). This follows from the commutant description and \cref{th:reduce}.
+
+\paragraph{Lowest-level filling.}
+For an arbitrary pure variational problem orbital stationarity alone gives no ordering inside the shell. On the minimizing set compare the largest occupied and smallest empty eigenvalues of the central Hamiltonian transported by \(Y_t\). For \(0<k<d\) the non-strict inequality is exactly the lowest-level filling test since the two subspaces reduce the operator. Under the \emph{real analyticity} hypothesis this is a subanalytic test, by finite-dimensional spectral comparison and the contour formula with an extra factor \(z\) for the central Hamiltonian. We make no subanalyticity assertion for a merely smooth interaction.
