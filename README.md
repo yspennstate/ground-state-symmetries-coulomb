@@ -17,3 +17,5 @@ For fixed electron number N, we prove that the symmetry types of unrestricted at
 The numerical checks illustrate the statements and do not replace the proofs.
 
 See also the [Math Brain repository](https://github.com/yspennstate/math-brain-public), the [Brain framework](https://github.com/yspennstate/brain-framework-public) and the [Math Brain research atlas](https://yspennstate.github.io/math-brain/).
+
+DOI: [10.5281/zenodo.25665574](https://doi.org/10.5281/zenodo.25665574)
